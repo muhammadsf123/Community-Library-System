@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Book - Community Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Community Library - Search for a Book</h1>
+</header>
+
+<nav>
+    <ul class="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="add.html">Add Book</a></li>
+        <li><a href="delete.html">Delete Book</a></li>
+        <li><a href="books.html">Available Books</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="intro">
+        <h2>Search for Books</h2>
+        <p>Use this page to search for books by their title. This helps you quickly locate books in the library collection.</p>
+        <p>You can also verify if a book already exists before adding or deleting it.</p>
+    </section>
+
+    <section class="search-section">
+        <h3>Search Book</h3>
+        <p>Enter the title of the book you are looking for:</p>
+        <div class="search">
+            <input type="text" id="searchTitle" placeholder="Enter Book Title">
+            <button class="btn-secondary" onclick="searchBook()">Search</button>
+        </div>
+        <ul id="bookList"></ul>
+        <p id="errorMessage" style="color:red; margin-top:10px;"></p>
+        <p id="successMessage" style="color:green; margin-top:10px;"></p>
+        <p>Tip: Enter the exact book title for accurate results. Partial titles may return no results.</p>
+    </section>
+
+    <section class="guidelines">
+        <h3>Search Guidelines</h3>
+        <ul>
+            <li>Ensure correct spelling of the book title.</li>
+            <li>Use the search before adding a new book to avoid duplicates.</li>
+            <li>If the book is not found, it may not be in the library collection yet.</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Community Library. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

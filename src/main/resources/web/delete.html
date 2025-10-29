@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delete Book - Community Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Community Library - Delete a Book</h1>
+</header>
+
+<nav>
+    <ul class="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="add.html">Add Book</a></li>
+        <li><a href="search.html">Search Book</a></li>
+        <li><a href="books.html">Available Books</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="intro">
+        <h2>Remove Books from the Library</h2>
+        <p>This page allows administrators to delete books from the library collection. Please handle this action carefully as it cannot be undone.</p>
+    </section>
+
+    <section class="delete-section">
+        <h3>Delete a Book</h3>
+        <p>Select a book from the list below and click the "Delete" button. Ensure the book is no longer needed before removing it.</p>
+        <ul id="bookList"></ul>
+        <p id="errorMessage" style="color:red; margin-top:10px;"></p>
+        <p id="successMessage" style="color:green; margin-top:10px;"></p>
+        <p>Tip: Use the search function to confirm the book exists before deleting.</p>
+    </section>
+
+    <section class="guidelines">
+        <h3>Deletion Guidelines</h3>
+        <ul>
+            <li>Only delete books that are outdated or no longer available.</li>
+            <li>Double-check the book title to avoid accidental deletions.</li>
+            <li>Use the "Available Books" page to review the current collection before deleting.</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Community Library. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

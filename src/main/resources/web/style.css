@@ -1,0 +1,144 @@
+/* ===== Base Styling ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* ===== Header ===== */
+header {
+    background-color: #b71c1c; /* dark red */
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+/* ===== Navigation Bar ===== */
+nav {
+    background-color: #388e3c; /* green */
+}
+
+.navbar {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar li {
+    margin: 0 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 0;
+    display: inline-block;
+}
+
+.navbar a:hover {
+    background-color: #66bb6a;
+    border-radius: 5px;
+}
+
+/* ===== Main Section ===== */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2, h3 {
+    color: #b71c1c;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form, .search {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* ===== Buttons ===== */
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #b71c1c; /* red */
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #e53935;
+}
+
+.btn-secondary {
+    background-color: #388e3c; /* green */
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #66bb6a;
+}
+
+/* ===== Book List ===== */
+#bookList {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+#bookList li {
+    background: white;
+    margin-bottom: 10px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-left: 5px solid #b71c1c;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#bookList li button {
+    background-color: #b71c1c;
+    color: white;
+}
+
+#bookList li button:hover {
+    background-color: #e53935;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #b71c1c;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+}

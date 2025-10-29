@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Available Books - Community Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Community Library - Available Books</h1>
+</header>
+
+<nav>
+    <ul class="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="add.html">Add Book</a></li>
+        <li><a href="search.html">Search Book</a></li>
+        <li><a href="delete.html">Delete Book</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="intro">
+        <h2>Library Collection</h2>
+        <p>Browse all books currently available in the community library. This collection is regularly updated with new titles to support learning and reading for all members.</p>
+    </section>
+
+    <section class="book-list-section">
+        <h3>All Available Books</h3>
+        <p>The list below shows all books currently in the library. You can delete outdated entries or search for a specific title using the navigation above.</p>
+        <ul id="bookList"></ul>
+        <p id="errorMessage" style="color:red; margin-top:10px;"></p>
+        <p id="successMessage" style="color:green; margin-top:10px;"></p>
+        <p>Tip: Click "Delete" to remove books no longer available. Refresh the page to see updates after changes.</p>
+    </section>
+
+    <section class="guidelines">
+        <h3>Library Usage Guidelines</h3>
+        <ul>
+            <li>Check for duplicates before adding new books.</li>
+            <li>Use the search page to quickly locate specific titles.</li>
+            <li>Always confirm before deleting a book to avoid mistakes.</li>
+            <li>New books are added frequently, so revisit this page for updates.</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Community Library. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

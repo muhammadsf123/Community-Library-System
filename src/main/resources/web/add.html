@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Book - Community Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Community Library - Add a New Book</h1>
+</header>
+
+<nav>
+    <ul class="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Search Book</a></li>
+        <li><a href="delete.html">Delete Book</a></li>
+        <li><a href="books.html">Available Books</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="intro">
+        <h2>Welcome to the Add Book Page</h2>
+        <p>Here, you can add new books to the library collection. Keeping the library database updated ensures that all community members have access to the latest resources.</p>
+        <p>Please ensure that the book is not already in the system to avoid duplicates. Make sure the title and author are spelled correctly.</p>
+    </section>
+
+    <section class="form-section">
+        <h3>Enter Book Details</h3>
+        <p>Fill in the information below to add a new book to the library:</p>
+        <div class="form">
+            <input type="text" id="title" placeholder="Book Title">
+            <input type="text" id="author" placeholder="Author">
+            <button class="btn-primary" onclick="addBook()">Add Book</button>
+        </div>
+        <p id="errorMessage" style="color:red; margin-top:10px;"></p>
+        <p id="successMessage" style="color:green; margin-top:10px;"></p>
+        <p>Tip: Use the exact book title and author name to ensure accuracy.</p>
+    </section>
+
+    <section class="guidelines">
+        <h3>Guidelines for Adding Books:</h3>
+        <ul>
+            <li>Double-check spelling of the book title and author.</li>
+            <li>Only add books that are part of the library collection.</li>
+            <li>Use proper capitalization for book titles and author names.</li>
+            <li>If the book already exists, use the "Search Book" page to check.</li>
+        </ul>
+    </section>
+
+    <section class="information">
+        <h3>About This Feature</h3>
+        <p>Adding books allows the library to maintain a comprehensive and organized collection. Members can then search, browse, or borrow books efficiently.</p>
+        <p>Once a book is added successfully, it will appear in the "Available Books" section, and other users can access it immediately.</p>
+    </section>
+
+    <section class="help">
+        <h3>Need Help?</h3>
+        <p>If you encounter any issues adding a book, please contact the library administrator. Make sure that your input fields are not empty, and the book title is unique in the system.</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Community Library. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
